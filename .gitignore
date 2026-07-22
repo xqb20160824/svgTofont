@@ -1,0 +1,10 @@
+.tmp
+.library
+.vite
+node_modules
+dist
+.DS_Store
+*.log
+
+projects
+

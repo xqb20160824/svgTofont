@@ -1,0 +1,28 @@
+{
+  "name": "svgtofont-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm:server\" \"npm:client:wait\"",
+    "client": "vite",
+    "client:wait": "node scripts/wait-for-server.mjs && vite",
+    "server": "node --watch --watch-path=server.mjs server.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.2",
+    "oslllo-svg-fixer": "^6.0.1",
+    "svgtofont": "^6.5.3",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "concurrently": "^9.1.2",
+    "vite": "^6.0.7"
+  }
+}
